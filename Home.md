@@ -17,4 +17,5 @@ Etapp 6
 Etapp 7
 
 Liikmed: Siim, Markus ja Anton
+
 Kontakt:
