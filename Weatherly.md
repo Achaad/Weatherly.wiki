@@ -4,6 +4,8 @@ Welcome to the Weatherly wiki!
 
 [Etapp 1](https://github.com/Achaad/Weatherly/wiki/Etapp-1)
 
+[Prototüüp]
+
 Etapp 2
 
 Etapp 3
