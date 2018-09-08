@@ -4,6 +4,7 @@
 * Front end: JavaScript
 * HTML 5.0
 * CSS
+* MySQL
 
 ## Meeskond
 ### Liikmed:
