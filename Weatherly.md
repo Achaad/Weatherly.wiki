@@ -1,8 +1,8 @@
 Welcome to the Weatherly wiki!
 
-Projektiplaan
+[Projektiplaan](https://github.com/Achaad/Weatherly/wiki/Projektiplaan)
 
-Etapp 1
+[Etapp 1](https://github.com/Achaad/Weatherly/wiki/Etapp-1)
 
 Etapp 2
 
