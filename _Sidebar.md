@@ -1,1 +1,1 @@
-[[Link Text|Home]]
+[[Home|Home]]
