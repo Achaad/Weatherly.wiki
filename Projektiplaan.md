@@ -1,4 +1,7 @@
 # Projektiplaan
+
+[Projekti animatsioon](https://marvelapp.com/ed59c04)
+
 ## Tehnoloogiad
 * Back end: Java Spring Boot. 
 * Front end: JavaScript
