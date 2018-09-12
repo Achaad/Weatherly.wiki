@@ -12,5 +12,5 @@ Welcome to the Weatherly wiki!
 ## Meeskond
 ### Liikmed:
 * Anton Perepelenko
-* Siim-Alexander Kütt
+* Siim Kütt
 * Markus-Oliver Tamm
