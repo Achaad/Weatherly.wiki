@@ -6,11 +6,6 @@
 * CSS
 * MySQL
 
-## Meeskond
-### Liikmed:
-* Anton Perepelenko
-* Siim-Alexander Kütt
-* Markus-Oliver Tamm
 
 ### Rollid
 * Back end: Anton
