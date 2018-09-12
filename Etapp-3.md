@@ -1,0 +1,2 @@
+| Ülesanne  | Etapp | Punktid |
+| --------  | ----- | ------- |
