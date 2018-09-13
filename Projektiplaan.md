@@ -11,11 +11,10 @@
 
 
 ### Rollid
-* Back end: Anton
+* Back end: Anton, Siim
 * Front end: Markus
-* Full stack: Siim
 
 ### Üldinfo
 Projekt on ilma juhita.
-Ülesandeid jaotatakse vabatahtlikult ja isikliku huvi järgi.
+Ülesandeid jaotatakse vabatahtlikult ja isikliku huvi järgi. Vajadusel teevad kõik tiimi liikmed nii front kui ka back endi.
 Nädaldavahetusel füüsiliselt ei tule kokku, kuid suhtlemine ja kosstöö on vüimalik interneti kaudu.
