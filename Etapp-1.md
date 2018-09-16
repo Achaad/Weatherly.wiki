@@ -5,3 +5,6 @@
 | Projektiplaan  | 1. | 5p |
 |Rakenduse ülesseadmine testkeskkonda | 2. | 6p|
 |Külastajate statistika kogumine| 5.| 10.8p|
+
+
+!Külastajate statistika kogumine
