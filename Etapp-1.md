@@ -8,4 +8,4 @@
 
 
 # Külastajate statistika kogumine
-[Stats](www.weatherly.me/stats)
+Iga külastaja kohta kogutakse andmeid tema operatsioonisüsteemi, külastusaja, browseri, ip-addressi kohta. Lisaks veel kas on mobiilne või pole. [Stats](www.weatherly.me/stats)
