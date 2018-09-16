@@ -7,4 +7,5 @@
 |Külastajate statistika kogumine| 5.| 10.8p|
 
 
-!Külastajate statistika kogumine
+#Külastajate statistika kogumine
+[Stats](www.weatherly,me/stats)
