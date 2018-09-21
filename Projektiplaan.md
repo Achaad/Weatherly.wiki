@@ -19,4 +19,4 @@
 ### Üldinfo
 Projekt on ilma juhita.
 Ülesandeid jaotatakse vabatahtlikult ja isikliku huvi järgi. Vajadusel teevad kõik tiimi liikmed nii front kui ka back endi.
-Nädaldavahetusel füüsiliselt ei tule kokku, kuid suhtlemine ja kosstöö on võimalik interneti kaudu.
+Nädalavahetusel füüsiliselt ei tule kokku, kuid suhtlemine ja kosstöö on võimalik interneti kaudu. Üldiselt proovime teha võimalikult palju võimalikult vara.
