@@ -5,7 +5,7 @@
 | Projektiplaan  | 1. | 5p |
 |Rakenduse ülesseadmine testkeskkonda | 2. | 6p|
 |Andmete salvestamine andmebaasi |3.| 1.4p|
-|Külastajate statistika kogumine| 5.| 10.8p|
+
 
 
 # Andmete salvestamine andmebaasi
