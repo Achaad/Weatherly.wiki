@@ -5,3 +5,5 @@
 | Autentimine | 4.2p | 4.
 | Otsingumootoritele optimeerimine | 4.2p | 4.
 | Mitmekeelne kasutajaliides | 4.2p | 4.
+| Külastajate statistika kogumine| 5.| 9.6p|
+| SSL Kasutamine | 5.| 9.6p|
