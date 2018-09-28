@@ -7,3 +7,9 @@
 | Mitmekeelne kasutajaliides |4.| 4.2p 
 | Külastajate statistika kogumine| 5.| 9.6p|
 | SSL Kasutamine | 5.| 9.6p|
+
+# Külastajate statistika kogumine
+Iga külastaja kohta kogutakse andmeid tema operatsioonisüsteemi, külastusaja, browseri, ip-addressi kohta. Lisaks veel kas on mobiilne või pole. www.weatherly.me/stats
+
+# SSL Kasutamine
+Sertifikaat on paigaldatud https://weatherly.me
