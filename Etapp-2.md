@@ -12,4 +12,4 @@
 Iga külastaja kohta kogutakse andmeid tema operatsioonisüsteemi, külastusaja, browseri, ip-addressi kohta. Lisaks veel kas on mobiilne või pole. www.weatherly.me/stats
 
 # SSL Kasutamine
-Sertifikaat on paigaldatud https://weatherly.me
+Sertifikaat on paigaldatud. Http routeb -> https://weatherly.me
