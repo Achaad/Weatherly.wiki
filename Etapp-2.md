@@ -12,6 +12,9 @@
 # Külastajate statistika kogumine
 Iga külastaja kohta kogutakse andmeid tema operatsioonisüsteemi, külastusaja, browseri, ip-addressi kohta. Lisaks veel kas on mobiilne või pole. www.weatherly.me/stats
 
+# Otsingumootoritele optimeerimine
+Lehe päised sisaldavad keyworde, jms nõudeid. 
+
 # Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 Statistikad näevad ainult sisseloginud kasutajad.
 
