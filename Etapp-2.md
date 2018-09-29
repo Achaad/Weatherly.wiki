@@ -5,11 +5,15 @@
 | Autentimine | 4. | 4.2p 
 | Otsingumootoritele optimeerimine | 4. | 4.2p
 | Mitmekeelne kasutajaliides |4.| 4.2p 
+|Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)|4.|4.2p
 | Külastajate statistika kogumine| 5.| 9.6p|
 | SSL Kasutamine | 5.| 9.6p|
 
 # Külastajate statistika kogumine
 Iga külastaja kohta kogutakse andmeid tema operatsioonisüsteemi, külastusaja, browseri, ip-addressi kohta. Lisaks veel kas on mobiilne või pole. www.weatherly.me/stats
+
+# Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+Statistikad näevad ainult sisseloginud kasutajad.
 
 # SSL Kasutamine
 Sertifikaat on paigaldatud. Http routeb -> https://weatherly.me
