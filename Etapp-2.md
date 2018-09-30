@@ -9,6 +9,9 @@
 | Külastajate statistika kogumine| 5.| 9.6p|
 | SSL Kasutamine | 5.| 9.6p|
 
+# JOIN lause ja agregeeritud andmed
+[Link](https://github.com/Achaad/Weatherly/blob/master/src/main/java/com/weatherly/demo/repositories/StatisticsRepository.java)
+
 # Külastajate statistika kogumine
 Iga külastaja kohta kogutakse andmeid tema operatsioonisüsteemi, külastusaja, browseri, ip-addressi kohta. Lisaks veel kas on mobiilne või pole. www.weatherly.me/stats
 
