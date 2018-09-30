@@ -8,6 +8,7 @@
 |Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)|4.|4.2p
 | Külastajate statistika kogumine| 5.| 9.6p|
 | SSL Kasutamine | 5.| 9.6p|
+|Kokku| Punkte| 38.4p|
 
 # JOIN lause ja agregeeritud andmed
 [Link](https://github.com/Achaad/Weatherly/blob/master/src/main/java/com/weatherly/demo/repositories/StatisticsRepository.java)
