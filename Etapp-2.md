@@ -20,7 +20,7 @@ Iga külastaja kohta kogutakse andmeid tema operatsioonisüsteemi, külastusaja,
 Lehe päised sisaldavad keyworde, jms nõudeid. [Link](https://github.com/Achaad/Weatherly/blob/master/src/main/resources/templates/index.html)
 
 # Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
-Statistikad näevad ainult sisseloginud kasutajad.
+User lehele pääsevad ainult sisseloginud.
 
 # SSL Kasutamine
 Sertifikaat on paigaldatud. Http routeb -> https://weatherly.me
