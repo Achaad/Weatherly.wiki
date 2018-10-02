@@ -10,6 +10,12 @@
 | SSL Kasutamine | 5.| 9.6p|
 |Kokku| Punkte| 38.4p|
 
+# Autentimine
+Google ja Facebook login funktsionaalsus lehel. [Login](https://weatherly.me/login)
+
+# Mitmekeelne kasutajaliides
+Lehel võimalik valida Eesti/Inglise keele vahel.
+
 # JOIN lause ja agregeeritud andmed
 [Link](https://github.com/Achaad/Weatherly/blob/master/src/main/java/com/weatherly/demo/repositories/StatisticsRepository.java)
 
