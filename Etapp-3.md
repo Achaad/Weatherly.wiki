@@ -6,7 +6,6 @@
 | AJAX viited (bookmarks) | 3. | 1p
 | XML-põhiste keelte kooskasutus  |3.| 1p
 | CDN failide test: |3.|1p
-| Külastajate statistika kogumine| 3.| 1p |
 | Automaatteavitus | 3.| 1p |
 | Faililaadimisevorm | 3.| 1p |
 |Kokku| Punkte| X|
