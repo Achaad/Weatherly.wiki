@@ -9,3 +9,19 @@
 | Automaatteavitus | 3.| 1p |
 | Faililaadimisevorm | 3.| 1p |
 |Kokku| Punkte| X|
+
+# Javascript-ga lehel muudatuste tegemine
+
+# Leheosade hilisem laadimine
+
+# Interaktiivne ehk rakendusesisene abiinfo
+
+# AJAX viited (bookmarks)
+
+# XML-põhiste keelte kooskasutus
+
+# CDN failide test:
+
+# Automaatteavitus
+
+# Faililaadimisevorm
