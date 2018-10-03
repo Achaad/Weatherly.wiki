@@ -11,7 +11,7 @@
 |Kokku| Punkte| X|
 
 # Javascript-ga lehel muudatuste tegemine
-Language dropdown invoked by javascript.
+Language dropdown kutsutakse välja javascriptiga.
 
 # Leheosade hilisem laadimine
 
