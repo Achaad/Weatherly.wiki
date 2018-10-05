@@ -17,6 +17,7 @@ Google ja Facebook login funktsionaalsus lehel. [Login](https://weatherly.me/log
 
 #Ajax Kasutamine
 [XHTML Request Link](https://github.com/Achaad/Weatherly/blob/master/src/main/resources/static/js/pieChart.js)
+
 Teeb XHTML request päringu ja joonistab statistika saadud JSON tulemustest.
 
 # XML-põhiste keelte kooskasutus
