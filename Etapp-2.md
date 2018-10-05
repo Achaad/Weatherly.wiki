@@ -16,8 +16,8 @@
 # Autentimine
 Google ja Facebook login funktsionaalsus lehel. [Login](https://weatherly.me/login)
 
-# AJAX viited (bookmarks)
-[Statistika](wwww.weatherly.me/stats) Selle bookmarkimine, valitud keelega isegi, salvestab korrektselt bookmarki.
+# AJAX viited (bookmarks) 
+wwww.weatherly.me/stats Selle bookmarkimine, valitud keelega isegi, salvestab korrektselt bookmarki.
 
 # Ajax Kasutamine
 [XHTML Request Link](https://github.com/Achaad/Weatherly/blob/master/src/main/resources/static/js/pieChart.js)
