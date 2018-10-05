@@ -3,6 +3,7 @@
 | Andmebaasi andmete esitamine (sh. JOIN lause) | 3. | 1.2p
 | Agregeeritud andmete esitamine |3. | 1.2p
 | XML-põhiste keelte kooskasutus  |3.| 1.2p
+| AJAX viited (bookmarks) | 3. | 1.2p
 | Autentimine | 4. | 4.2p 
 | Otsingumootoritele optimeerimine | 4. | 4.2p
 | Mitmekeelne kasutajaliides |4.| 4.2p 
@@ -10,10 +11,13 @@
 |AJAX kasutamine| 4.| 4.2p
 | Külastajate statistika kogumine| 5.| 9.6p|
 | SSL Kasutamine | 5.| 9.6p|
-|Kokku| Punkte| 43.8p|
+|Kokku| Punkte| 45p|
 
 # Autentimine
 Google ja Facebook login funktsionaalsus lehel. [Login](https://weatherly.me/login)
+
+# AJAX viited (bookmarks)
+[Statistika](wwww.weatherly.me/stats) Selle bookmarkimine, valitud keelega isegi, salvestab korrektselt bookmarki.
 
 # Ajax Kasutamine
 [XHTML Request Link](https://github.com/Achaad/Weatherly/blob/master/src/main/resources/static/js/pieChart.js)
