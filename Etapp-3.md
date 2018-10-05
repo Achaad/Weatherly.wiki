@@ -18,8 +18,6 @@ Language dropdown kutsutakse välja javascriptiga.
 
 # AJAX viited (bookmarks)
 
-# XML-põhiste keelte kooskasutus
-
 # CDN failide test:
 
 # Automaatteavitus
