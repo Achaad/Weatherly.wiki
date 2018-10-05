@@ -7,12 +7,17 @@
 | Otsingumootoritele optimeerimine | 4. | 4.2p
 | Mitmekeelne kasutajaliides |4.| 4.2p 
 |Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)|4.|4.2p
+|AJAX kasutamine| 4.| 4.2p
 | Külastajate statistika kogumine| 5.| 9.6p|
 | SSL Kasutamine | 5.| 9.6p|
-|Kokku| Punkte| 39.6p|
+|Kokku| Punkte| 43.8p|
 
 # Autentimine
 Google ja Facebook login funktsionaalsus lehel. [Login](https://weatherly.me/login)
+
+#Ajax Kasutamine
+[XHTML Request Link](https://github.com/Achaad/Weatherly/blob/master/src/main/resources/static/js/pieChart.js)
+Teeb XHTML request päringu ja joonistab statistika saadud JSON tulemustest.
 
 # XML-põhiste keelte kooskasutus
 Thymeleaf integreerimine
