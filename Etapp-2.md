@@ -9,7 +9,7 @@
 |Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)|4.|4.2p
 | Külastajate statistika kogumine| 5.| 9.6p|
 | SSL Kasutamine | 5.| 9.6p|
-|Kokku| Punkte| 38.4p|
+|Kokku| Punkte| 39.6p|
 
 # Autentimine
 Google ja Facebook login funktsionaalsus lehel. [Login](https://weatherly.me/login)
