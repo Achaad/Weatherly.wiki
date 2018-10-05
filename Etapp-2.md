@@ -14,6 +14,9 @@
 # Autentimine
 Google ja Facebook login funktsionaalsus lehel. [Login](https://weatherly.me/login)
 
+# XML-põhiste keelte kooskasutus
+Thymeleaf integreerimine
+
 # Mitmekeelne kasutajaliides
 Lehel võimalik valida Eesti/Inglise keele vahel.
 
