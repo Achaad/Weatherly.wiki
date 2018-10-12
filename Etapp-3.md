@@ -14,6 +14,7 @@ Language dropdown kutsutakse välja javascriptiga.
 
 # Leheosade hilisem laadimine
 Stats leht laeb graafikud alles siis, kui ülejäänud dokument on laetud.
+https://github.com/Achaad/Weatherly/blob/issue-35%2C36/weatherFront/src/main/resources/static/js/pieChart.js
 
 # Interaktiivne ehk rakendusesisene abiinfo
 Indexlehe search bar annab vale sisendi korral veateate searchbari "hint"ina.
