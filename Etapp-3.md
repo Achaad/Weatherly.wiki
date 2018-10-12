@@ -13,8 +13,10 @@
 Language dropdown kutsutakse välja javascriptiga.
 
 # Leheosade hilisem laadimine
+Stats leht laeb graafikud alles siis, kui ülejäänud dokument on laetud.
 
 # Interaktiivne ehk rakendusesisene abiinfo
+Indexlehe search bar annab vale sisendi korral veateate searchbari "hint"ina.
 
 # CDN failide test:
 
