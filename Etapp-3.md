@@ -26,3 +26,5 @@ Indexlehe search bar annab vale sisendi korral veateate searchbari "hint"ina.
 # Faililaadimisevorm
 
 # Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+
+User page nähtav ainult meldinutele. www.weatherly.me/user
