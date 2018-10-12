@@ -6,6 +6,7 @@
 | CDN failide test: |3.|1p
 | Automaatteavitus | 3.| 1p |
 | Faililaadimisevorm | 3.| 1p |
+| Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) | 3. | 1p
 |Kokku| Punkte| X|
 
 # Javascript-ga lehel muudatuste tegemine
@@ -20,3 +21,5 @@ Language dropdown kutsutakse välja javascriptiga.
 # Automaatteavitus
 
 # Faililaadimisevorm
+
+# Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
