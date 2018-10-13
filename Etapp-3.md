@@ -22,6 +22,7 @@ Indexlehe search bar annab vale sisendi korral veateate searchbari "hint"ina.
 # CDN failide test:
 
 # Automaatteavitus
+Kasutaja sisse logimisel saadetakse talle meili, kus on kirjas tema nimi, sisse logimise aeg ning tema ip-aadress.
 
 # Faililaadimisevorm
 
