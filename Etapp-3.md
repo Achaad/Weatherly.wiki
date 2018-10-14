@@ -6,12 +6,15 @@
 | CDN failide test: |3.|1p
 | Automaatteavitus | 3.| 1p |
 | Faililaadimisevorm | 3.| 1p |
+|VeebilehelSisuEsitamineKaardil| 4.| 4.8p|
 | Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) | 3. | 1p
 |Kokku| Punkte| X|
 
 # Javascript-ga lehel muudatuste tegemine
 Language dropdown kutsutakse välja javascriptiga.
 
+# VeebilehelSisuEsitamineKaardil
+Stats lehel on google mapsi kaart Eesti markeriga.
 # Leheosade hilisem laadimine
 Stats leht laeb graafikud alles siis, kui ülejäänud dokument on laetud.
 https://github.com/Achaad/Weatherly/blob/issue-35%2C36/weatherFront/src/main/resources/static/js/pieChart.js
