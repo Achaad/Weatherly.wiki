@@ -7,7 +7,7 @@
 | Faililaadimisevorm | 3.| 1p |
 |VeebilehelSisuEsitamineKaardil| 4.| 4.8p|
 | Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) | 3. | 1p
-|Kokku| Punkte| X|
+|Kokku| Punkte| 10.8p|
 
 # Javascript-ga lehel muudatuste tegemine
 Language dropdown kutsutakse välja javascriptiga.
