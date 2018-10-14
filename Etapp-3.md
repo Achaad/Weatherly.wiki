@@ -28,6 +28,7 @@ Indexlehe search bar annab vale sisendi korral veateate searchbari "hint"ina.
 Kasutaja sisse logimisel saadetakse talle meili, kus on kirjas tema nimi, sisse logimise aeg ning tema ip-aadress.
 
 # Faililaadimisevorm
+Saidile saab laadida .png, .jpg või .gif faile, mille suurus ei ületa 1MB-i. Kui faili ei valita, annab vea, kui on vales vormingus, annab vea, kui kõik õnnestub, siis ka ütleb seda.
 
 # Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 
