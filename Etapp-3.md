@@ -3,7 +3,6 @@
 | Javascript-ga lehel muudatuste tegemine | 3. | 1p
 | Leheosade hilisem laadimine |3. | 1p
 | Interaktiivne ehk rakendusesisene abiinfo | 3. | 1p 
-| CDN failide test: |3.|1p
 | Automaatteavitus | 3.| 1p |
 | Faililaadimisevorm | 3.| 1p |
 |VeebilehelSisuEsitamineKaardil| 4.| 4.8p|
@@ -21,8 +20,6 @@ https://github.com/Achaad/Weatherly/blob/issue-35%2C36/weatherFront/src/main/res
 
 # Interaktiivne ehk rakendusesisene abiinfo
 Indexlehe search bar annab vale sisendi korral veateate searchbari "hint"ina.
-
-# CDN failide test:
 
 # Automaatteavitus
 Kasutaja sisse logimisel saadetakse talle meili, kus on kirjas tema nimi, sisse logimise aeg ning tema ip-aadress.
