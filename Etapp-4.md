@@ -1,6 +1,5 @@
 | Ülesanne  | Etapp | Punktid |
 | --------  | ----- | ------- |
-
 | Andmete surumine (st. data push) | 4. | 4p
 | Pangalingi kasutamine |4. | 4p
 | Interaktiivne ehk rakendusesisene abiinfo | 4. | 4p 
