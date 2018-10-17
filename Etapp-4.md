@@ -5,3 +5,12 @@
 | Interaktiivne ehk rakendusesisene abiinfo | 4. | 4p 
 | Smart-ID| 5.| 6p |
 |Kokku| Punkte| 18p|
+
+
+#  Andmete surumine (st. data push)
+
+#  Pangalingi kasutamine
+
+#  Interaktiivne ehk rakendusesisene abiinfo
+
+#  Smart-ID
