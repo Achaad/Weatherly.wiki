@@ -5,9 +5,9 @@
 | Interaktiivne ehk rakendusesisene abiinfo | 3. | 1p 
 | Automaatteavitus | 3.| 1p |
 | Faililaadimisevorm | 3.| 1p |
-|VeebilehelSisuEsitamineKaardil| 4.| 4.8p|
+|VeebilehelSisuEsitamineKaardil| 4.| 3.6p|
 | Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) | 3. | 1p
-|Kokku| Punkte| 10.8p|
+|Kokku| Punkte| 9.6p|
 
 # Javascript-ga lehel muudatuste tegemine
 Language dropdown kutsutakse välja javascriptiga.
