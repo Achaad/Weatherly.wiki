@@ -19,3 +19,5 @@ Veebichat aadressil www.weatherly.me/webchat on näide andmete surumisest.
 #  Smart-ID
 
 # CDN failide Test
+
+Head fragmenti jquery failimisel proovitakse see asendada uue scriptiga.
