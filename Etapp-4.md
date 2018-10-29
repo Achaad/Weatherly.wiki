@@ -10,6 +10,8 @@
 
 #  Andmete surumine (st. data push)
 
+Veebichat aadressil www.weatherly.me/webchat on näide andmete surumisest.
+
 #  Pangalingi kasutamine
 
 #  Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
