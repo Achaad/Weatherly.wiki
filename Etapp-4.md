@@ -1,7 +1,6 @@
 | Ülesanne  | Etapp | Punktid |
 | --------  | ----- | ------- |
 | Andmete surumine (st. data push) | 4. | 4p
-| Pangalingi kasutamine |4. | 4p
 | Võrguühenduseta kasutatav vähemalt osa funktsionaalsust| 4. | 4p 
 | Smart-ID| 5.| 6p |
 | CDN failide Test | 3. | 0.8p
@@ -12,7 +11,6 @@
 
 Veebichat aadressil www.weatherly.me/webchat on näide andmete surumisest.
 
-#  Pangalingi kasutamine
 
 #  Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 
