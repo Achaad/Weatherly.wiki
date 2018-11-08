@@ -2,7 +2,6 @@
 | --------  | ----- | ------- |
 | Andmete surumine (st. data push) | 4. | 4p
 | Võrguühenduseta kasutatav vähemalt osa funktsionaalsust| 4. | 4p 
-| Smart-ID| 5.| 6p |
 | CDN failide Test | 3. | 0.8p
 |Kokku| Punkte| 18p|
 
