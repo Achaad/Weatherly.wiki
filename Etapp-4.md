@@ -3,7 +3,7 @@
 | Andmete surumine (st. data push) | 4. | 4p
 | Võrguühenduseta kasutatav vähemalt osa funktsionaalsust| 4. | 4p 
 | CDN failide Test | 3. | 0.8p
-|Kokku| Punkte| 18p|
+|Kokku| Punkte| 8.8p|
 
 
 #  Andmete surumine (st. data push)
