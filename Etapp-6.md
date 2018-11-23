@@ -5,9 +5,9 @@
 | Jõudlustestid | 6. | 6p
 |Kokku| Punkte| 18p |
 
-#Päringute arvu ja mahu piiramine
+# Päringute arvu ja mahu piiramine
 
 
-#Automaattestid
+# Automaattestid
 
-#Jõudlustestid
+# Jõudlustestid
