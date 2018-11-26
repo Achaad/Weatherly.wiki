@@ -13,6 +13,8 @@
 # Jõudlustestid
 
 Testid enne optimiseerimist: 
-loadimpact.com lehel weatherly.me: 
+loadimpact.com lehel weatherly.me:
+
 Test 1: 5 minutit, aina kasvav kasutajate arv(stress test). Keskmine ooteaeg: 75 ms, suurim ooteaeg: 91 ms.
+
 Test 2: 5 minutit, pidevalt suur kasutajate arv(load test). Keskmine ooteaeg: 
