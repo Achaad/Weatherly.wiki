@@ -15,9 +15,9 @@
 Testid enne optimiseerimist: 
 loadimpact.com lehel weatherly.me:
 
-Test 1: 5 minutit, aina kasvav kasutajate arv(stress test). Kõige tihedamal hetkel tehakse 9 küsimist sekundis, keskmiselt 7 küsimist sekundis. Keskmine ooteaeg: 75 ms, suurim ooteaeg: 91 ms.![Test 1](https://drive.google.com/open?id=1SvssyeZM_YxTHipz068cxXhPyUrUGlNB)
+Test 1: 5 minutit, aina kasvav kasutajate arv(stress test). Kõige tihedamal hetkel tehakse 9 küsimist sekundis, keskmiselt 7 küsimist sekundis. Keskmine ooteaeg: 75 ms, suurim ooteaeg: 91 ms.
 
 Test 2: 5 minutit, pidevalt suur kasutajate arv(load test). Üsna järjepidev 8 küsimist sekundis. Keskmine ooteaeg: 76 ms.
 Suurim ooteaeg: 175ms. Selle testi puhul oli huvitav see, et kõige suurema koormusega ajal probleeme polnud, kuid kui kasutajad lahkusid, suurenes küsimise aeg märkimisväärselt.
 
-Test 3: 3 minutit, simuleerib järsku kasutajate arvu suurenemist. Tippajal keskmiselt 8 küsimist sekundis. Keskmine ooteaeg: 92ms, suurim ooteaeg: 1,29 s. Enne massilist kasutajate tulekut hüppas ooteaeg korraks väga kõrgele. Kasutajate massiline pealetulek suurendas ooteaega veidi ning see ajakasv kestis kuni peaaegu lõpuni välja. Lõpus normaliseerus ooteaeg.
+Test 3: 3 minutit, simuleerib järsku kasutajate arvu suurenemist (spike test). Tippajal keskmiselt 8 küsimist sekundis. Keskmine ooteaeg: 92ms, suurim ooteaeg: 1,29 s. Enne massilist kasutajate tulekut hüppas ooteaeg korraks väga kõrgele. Kasutajate massiline pealetulek suurendas ooteaega veidi ning see ajakasv kestis kuni peaaegu lõpuni välja. Lõpus normaliseerus ooteaeg.
