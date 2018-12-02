@@ -14,6 +14,8 @@ Kasutades Selenium Webdriverit kirjutati tested, mis katavad kogu back-end funkt
 
 Testid: https://github.com/Achaad/Weatherly/blob/master/src/main/java/com/weatherly/demo/services/UnitTests.java
 
+Kõik testid testid läksid viimase commiti järgselt läbi.
+
 # Jõudlustestid
 
 ## Testid enne optimiseerimist: 
