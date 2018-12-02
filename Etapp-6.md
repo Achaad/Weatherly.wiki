@@ -40,7 +40,7 @@ Suurim ooteaeg: 175ms. Selle testi puhul oli huvitav see, et kõige suurema koor
 ![eeltest2](https://user-images.githubusercontent.com/43058562/49154780-0437bf00-f322-11e8-9801-a82b9dbae824.jpg)
 
 ##### Pärast optimisatsiooni:
-[[images/test2]]
+[[images/test2.png]]
 Keskmine ooteaaeg: 75 ms
 Suurim ooteaeg: 76 ms
 Võrreldes eeltestiga suurenes rakenduse stabiilsus ja ooteaeg ei suurenenud.
@@ -53,5 +53,5 @@ Võrreldes eeltestiga suurenes rakenduse stabiilsus ja ooteaeg ei suurenenud.
 ![eeltest3](https://user-images.githubusercontent.com/43058562/49154786-06018280-f322-11e8-8872-a479a68e8c08.jpg)
 
 ##### Pärast optimisatsiooni:
-[[images/test3]
+[[images/test3.png]]
 Keskmine ooteaeg on stabiilselt 76 ms. Külastajate arvu suurenemine ei mõjutanud rakenduse tööt.
