@@ -26,7 +26,8 @@ loadimpact.com lehel weatherly.me:
 
 ![eeltest1](https://user-images.githubusercontent.com/43058562/49154681-bf138d00-f321-11e8-82ac-bd84bd531f25.JPG)
 
-![kontrolltest1][images/test1.png]
+##### Pärast optimisatsiooni:
+[[images/test1.png]]
 Keskmine ooteaeg: 75 ms
 Suurim ooteaeg: 77 ms
 
@@ -38,7 +39,8 @@ Suurim ooteaeg: 175ms. Selle testi puhul oli huvitav see, et kõige suurema koor
 
 ![eeltest2](https://user-images.githubusercontent.com/43058562/49154780-0437bf00-f322-11e8-9801-a82b9dbae824.jpg)
 
-![kontrolltest2][images/test2]
+##### Pärast optimisatsiooni:
+[[images/test2]]
 Keskmine ooteaaeg: 75 ms
 Suurim ooteaeg: 76 ms
 Võrreldes eeltestiga suurenes rakenduse stabiilsus ja ooteaeg ei suurenenud.
@@ -50,5 +52,6 @@ Võrreldes eeltestiga suurenes rakenduse stabiilsus ja ooteaeg ei suurenenud.
 
 ![eeltest3](https://user-images.githubusercontent.com/43058562/49154786-06018280-f322-11e8-8872-a479a68e8c08.jpg)
 
-![kontrolltest3][images/test3]
+##### Pärast optimisatsiooni:
+[[images/test3]
 Keskmine ooteaeg on stabiilselt 76 ms. Külastajate arvu suurenemine ei mõjutanud rakenduse tööt.
