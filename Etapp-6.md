@@ -18,21 +18,30 @@ Kõik testid testid läksid viimase commiti järgselt läbi.
 
 # Jõudlustestid
 
-## Testid enne optimiseerimist: 
+## Testid enne optimiseerimist:
 loadimpact.com lehel weatherly.me:
 
-#### Test 1 
+#### Test 1
 5 minutit, aina kasvav kasutajate arv(stress test). Kõige tihedamal hetkel tehakse 9 küsimist sekundis, keskmiselt 7 küsimist sekundis. Keskmine ooteaeg: 75 ms, suurim ooteaeg: 91 ms.
 
 ![eeltest1](https://user-images.githubusercontent.com/43058562/49154681-bf138d00-f321-11e8-82ac-bd84bd531f25.JPG)
 
+![kontrolltest1][images/test1.png]
+Keskmine ooteaeg: 75 ms
+Suurim ooteaeg: 77 ms
 
 
-#### Test 2 
+
+#### Test 2
 5 minutit, pidevalt suur kasutajate arv(load test). Üsna järjepidev 8 küsimist sekundis. Keskmine ooteaeg: 76 ms.
 Suurim ooteaeg: 175ms. Selle testi puhul oli huvitav see, et kõige suurema koormusega ajal probleeme polnud, kuid kui kasutajad lahkusid, suurenes küsimise aeg märkimisväärselt.
 
 ![eeltest2](https://user-images.githubusercontent.com/43058562/49154780-0437bf00-f322-11e8-9801-a82b9dbae824.jpg)
+
+![kontrolltest2][images/test2]
+Keskmine ooteaaeg: 75 ms
+Suurim ooteaeg: 76 ms
+Võrreldes eeltestiga suurenes rakenduse stabiilsus ja ooteaeg ei suurenenud.
 
 
 
@@ -41,3 +50,5 @@ Suurim ooteaeg: 175ms. Selle testi puhul oli huvitav see, et kõige suurema koor
 
 ![eeltest3](https://user-images.githubusercontent.com/43058562/49154786-06018280-f322-11e8-8872-a479a68e8c08.jpg)
 
+![kontrolltest3][images/test3]
+Keskmine ooteaeg on stabiilselt 76 ms. Külastajate arvu suurenemine ei mõjutanud rakenduse tööt.
