@@ -10,6 +10,10 @@
 
 # Automaattestid
 
+Kasutades Selenium Webdriverit kirjutati tested, mis katavad kogu back-end funktsionaalsuse ja ka osa front-end funktsionaalsuset.
+
+Testid: https://github.com/Achaad/Weatherly/blob/master/src/main/java/com/weatherly/demo/services/UserService.java
+
 # Jõudlustestid
 
 ## Testid enne optimiseerimist: 
